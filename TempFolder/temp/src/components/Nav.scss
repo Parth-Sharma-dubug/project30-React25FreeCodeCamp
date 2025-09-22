@@ -1,0 +1,40 @@
+#navContainer{
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    background-color: black;
+    color: white;
+    img{
+        height: 60px;
+        width: 60px;
+        border-radius: 60px;
+        margin: 30px;
+    }
+    #Linkobjects{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-direction: row;
+        margin: 100px;
+        gap: 50px;
+        font-size: larger;
+        li{
+            list-style-type: none;
+        }
+        li a{
+            text-decoration: none;
+            color: white;
+        }
+        li a:hover{
+            color: red;
+        }
+    }
+}
+Link:hover{
+    transform: scale(1.2);
+    text-decoration: underline;
+    transition: 1s;
+}
